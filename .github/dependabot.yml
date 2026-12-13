@@ -1,0 +1,14 @@
+version: 2
+updates:
+- package-ecosystem: github-actions
+  schedule:
+    interval: weekly
+  directory: /
+  groups:
+    security-updates:
+      applies-to: security-updates
+      patterns:
+      - '*'
+    routine-dependencies:
+      patterns:
+      - '*'
